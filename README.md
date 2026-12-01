@@ -7,4 +7,5 @@ A collection of solutions for Advent of Code challenges, with a different progra
 
 | Year | Progress | Language | Solutions
 |-----:|:------:|:------|:------|
-| 2025 | 2 / 12 | Zig | [2025-zig](https://github.com/VLRTroll/advent-of-code-solutions/tree/2025-zig) |
+| 2025 | 4 / 12 | Zig | [2025-zig](https://github.com/VLRTroll/advent-of-code-solutions/tree/2025-zig) |
+| 2026 | 1 / 12 | Perl | [2026-perl](https://github.com/VLRTroll/advent-of-code-solutions/tree/2026-perl) |
