@@ -1,8 +1,9 @@
+package Day1;
 use strict;
 use warnings;
 
 sub run {
-  open(my $input,  "<",  "input.txt")  or die "Can't open input.txt: $!";
+  open(my $input, "<", "day_1/input.txt") or die "Can't open input.txt: $!";
 
   my %id_frequencies = ();
 
@@ -10,8 +11,8 @@ sub run {
       $id_frequencies{int $id} += 1;
   }
 
-  print part1(\%id_frequencies), "\n";
-  print part2(\%id_frequencies), "\n";
+  print '* Part 1: ', part1(\%id_frequencies), "\n";
+  print '* Part 2: ', part2(\%id_frequencies), "\n";
 }
 
 sub part1 {
@@ -26,4 +27,4 @@ sub part2 {
   return $least_frequent_ids[0] * $least_frequent_ids[1] * $least_frequent_ids[2];
 }
 
-run();
+1;
