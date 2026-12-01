@@ -1,10 +1,25 @@
-# Advent of Code Solutions
+# Avent of Code 2026 - Perl
 
-A collection of solutions for Advent of Code challenges, with a different programming language per year.
+A collection of Advent of Code solutions implemented in Perl. Each day's solution lives in its own folder (e.g. `day_1/`).
 
-> **Note:** each year's solutions are maintained in a separate Git branch; the progress table below links to the branch for that year.
+**Perl version:** 5.38.2
 
+**Documentation:** https://perldoc.perl.org/perl
 
-| Year | Progress | Language | Solutions
-|-----:|:------:|:------|:------|
-| 2025 | 2 / 12 | Zig | [2025-zig](https://github.com/VLRTroll/advent-of-code-solutions/tree/2025-zig) |
+# Progress
+
+| Day | Part 1 | Part 2 |
+|-----:|:------:|:------|
+| [1](day_1) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
+| 11 | | |
+| 12 | | |
+
