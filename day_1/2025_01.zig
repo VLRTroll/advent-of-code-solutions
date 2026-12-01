@@ -8,8 +8,6 @@ pub fn run(input_path: string, allocator: std.mem.Allocator) void {
     const input = std.fs.cwd().readFileAlloc(allocator, input_path, 2 * 1024 * 1024) catch "";
     defer allocator.free(input);
 
-    std.debug.print("\x1b[33m[Day 1]\x1b[0m\n", .{});
-
     var rotations = readRotations(input, allocator) catch std.ArrayList(dial.Rotation).empty;
     defer rotations.deinit(allocator);
 

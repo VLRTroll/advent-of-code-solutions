@@ -24,6 +24,7 @@ pub fn main() !void {
 
     std.debug.print("\n", .{});
     if (days_solutions.get(day)) |runFn| {
+        std.debug.print("\x1b[33m[Day {}]\x1b[0m\n", .{day});
         runFn(input_path, allocator);
     } else {
         std.debug.print("\x1b[31m** No solutions found for Day {} **\x1b[0m\n", .{day});
