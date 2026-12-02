@@ -11,7 +11,7 @@ A collection of Advent of Code solutions implemented in Perl. Each day's solutio
 | Day | Part 1 | Part 2 |
 |-----:|:------:|:------|
 | [1](day_1) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
-| 2 | | |
+| [2](day_2) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
 | 3 | | |
 | 4 | | |
 | 5 | | |
