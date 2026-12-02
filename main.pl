@@ -1,7 +1,20 @@
 use strict;
 use warnings;
 
-require './day_1/2026_1.pm';
+my %solutions_registry = ();
+for my $i (1..12) {
+    my $path = "./day_$i/2026_$i.pm";
+    if (-e $path) { # check if path exists
+        require $path;
+        $solutions_registry{$i} = do { no strict 'refs'; \&{"Day${i}::run"} };
+    }
+}
 
-print "[Day 1]\n";
-Day1::run();
+my $day = <STDIN>;
+
+unless ($solutions_registry{$day}) {
+    die "** No solutions found for Day $day **\n";
+}
+
+print "[Day $day]\n";
+$solutions_registry{$day}();
