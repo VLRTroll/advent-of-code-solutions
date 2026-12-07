@@ -13,7 +13,7 @@ A collection of Advent of Code solutions implemented in Perl. Each day's solutio
 | [1](day_1) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
 | [2](day_2) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
 | [3](day_3) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
-| 4 | | |
+| [4](day_4) | <span style="color: yellow;">*</span> | <span style="color: yellow;">*</span> |
 | 5 | | |
 | 6 | | |
 | 7 | | |
